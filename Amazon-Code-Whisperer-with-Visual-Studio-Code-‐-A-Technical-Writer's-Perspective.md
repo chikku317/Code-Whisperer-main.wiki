@@ -33,27 +33,33 @@ Using Amazon Q, an interactive, generative AI-powered assistant available within
 ### Key Benefits
 
 **Effortless Code Sample Creation** 
+
 Amazon Code Whisperer examines the context. It suggests code snippets for you. This eliminates writing repetitive code samples repeatedly. You save time and effort, saving time and effort.
 
 ***Use Case***
+
 Code Whisperer analyzes context and suggests code snippets. This eliminates writing repetitive code samples repeatedly. You save time and effort, saving time and effort.
 In the following example, I requested Amazon Q to suggest me a java code sample for user login form to handle user authentication.
 
 ![ALT](https://github.com/chikku317/Code-Whisperer-main/blob/main/blob/master/Code_Oix7LxBu1U.gif)
 
 **Enhanced Documentation Accuracy**
+
 Code Whisperer provides code completions that match the developer's intent. This ensures your documentation includes accurate and up-to-date code samples, fostering trust in your work.
 
 ***Use Case***
+
 Including an incorrect code snippet in your documentation can be confusing for developers. In such scenarios where you ae unsure about the exact syntax for a specific function, you can refer to Amazon Q. It provides most accurate information about technical components, logics, and facts inside your code.
 In the following example, I asked Amazon Q to explain a part of code.
 
 ![ALT](https://github.com/chikku317/Code-Whisperer-main/blob/main/blob/master/Code_Loc1yxRA8B.gif)
 
 **Streamlined Documentation Updates**
+
 Whenever the developers push a latest change, and if the updated function is within Code Whisperer's capabilities, the suggested code snippets in your documentation might automatically reflect the changes. This can save you time and effort in manually updating code samples.
 
 **Future-Proofing Your Documentation**
+
  As Code Whisperer learns and expands its functionality, your documentation can potentially benefit by incorporating the new suggestions. This ensures your documentation stays relevant and helpful to developers.
 
 ### Conclusion
